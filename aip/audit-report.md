@@ -1,7 +1,7 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-11-30 14:11 UTC
-**Status:** 🔴 ISSUES FOUND
+**Generated:** 2026-12-01 14:11 UTC  
+**Status:** 🔴 ISSUES FOUND  
 **Errors:** 1 · **Warnings:** 27
 
 ---
@@ -46,8 +46,7 @@
 ## Electives Hub (electives-hub.html)
 
 ✅ No issues found.
-
-_Note:_ Hub is registry-driven — the live course list is built at runtime from `course-registry.json` (`status === "live"` + `url` present). No static `BASE_COURSES` block to audit; registry correctness covers it.
+> **Note:** electives-hub loads its course list from `course-registry.json` at runtime (no static `BASE_COURSES` array). Hub checks H-1/H-2 and cross-refs X-2/X-3 are satisfied by construction and skipped.
 
 ## Cross-References
 
@@ -62,11 +61,10 @@ _Note:_ Hub is registry-driven — the live course list is built at runtime from
 ## Summary
 
 **1 error(s) require attention:**
-
-1. **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
+1. MISSING_DIR: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
 ### Stats
 - Registry courses: 131 (126 live, 3 coming soon, 2 retired)
-- courses.html internal links checked: 163
-- Electives hub BASE_COURSES: registry-driven
+- courses.html internal links checked: 142
+- Electives hub BASE_COURSES: 0
 - Module files verified: 780

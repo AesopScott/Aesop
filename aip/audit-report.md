@@ -1,8 +1,8 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-06 14:09 UTC
+**Generated:** 2026-12-07 14:07 UTC
 **Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 29
+**Errors:** 1 · **Warnings:** 27
 
 ---
 
@@ -49,9 +49,7 @@
 
 ℹ️ electives-hub is registry-driven (loads live courses from course-registry.json at runtime); X-2 and X-3 skipped.
 
-### Warnings (5)
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `society` has no link from courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-11` has no link from courses.html
+### Warnings (3)
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no link from courses.html
@@ -65,6 +63,6 @@
 
 ### Stats
 - Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal links checked: 161
+- courses.html internal links checked: 163
 - Electives hub BASE_COURSES: 0
 - Module files verified: 780

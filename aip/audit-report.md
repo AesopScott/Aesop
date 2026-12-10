@@ -1,18 +1,17 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-09 14:09 UTC
-**Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 27
+**Generated:** 2026-12-10 14:09 UTC  
+**Status:** 🔴 ISSUES FOUND  
+**Errors:** 1 · **Warnings:** 26
 
 ---
 
 ## Course Registry (course-registry.json)
 
 ### Errors (1)
-- 🔴 **MISSING_DIR**: Registry course `eval-benchmark` (key: `eval-benchmark`, status: `live`) references `/ai-academy/modules/eval-benchmark/` which does not exist
+- 🔴 **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
-### Warnings (24)
-- 🟡 **EXTRA_MODULES**: ai-in-society has 9 files but registry defines 8 modules
+### Warnings (23)
 - 🟡 **EXTRA_MODULES**: ai-and-education has 7 files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: ai-leadership has 7 files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: gpt-vs-claude-vs-gemini has 9 files but registry defines 8 modules
@@ -44,7 +43,7 @@
 ## Electives Hub (electives-hub.html)
 
 ✅ No issues found.
-> Note: Electives hub now loads courses dynamically from `course-registry.json` (no static `BASE_COURSES` array). Checks H-1, H-2, X-2, X-3 are skipped — the registry is the sole source of truth for the hub.
+> Note: Electives hub loads courses dynamically from `course-registry.json` (no static `BASE_COURSES` array). Checks H-1, H-2, X-2, X-3 are skipped — the registry is the sole source of truth for the hub.
 
 ## Cross-References
 
@@ -53,15 +52,17 @@
 - 🟡 **NOT_IN_COURSES_HTML**: registry course "ap-7" has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course "eval-benchmark" has no link from courses.html
 
+> Note: electives-hub is registry-driven (loads live courses from course-registry.json at runtime); X-2 and X-3 skipped.
+
 ---
 
 ## Summary
 
 **1 error(s) require attention:**
-1. **MISSING_DIR**: Registry course `eval-benchmark` (key: `eval-benchmark`, status: `live`) references `/ai-academy/modules/eval-benchmark/` which does not exist
+1. **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
 ### Stats
-- Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal links checked: 20
+- Registry courses: 131 (126 live, 3 coming soon, 2 retired)
+- courses.html internal links checked: 21
 - Electives hub BASE_COURSES: n/a (registry-driven)
-- Module files verified: 780
+- Module files verified: 764

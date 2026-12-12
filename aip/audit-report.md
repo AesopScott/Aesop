@@ -1,6 +1,6 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-11 14:08 UTC  
+**Generated:** 2026-12-12 14:07 UTC  
 **Status:** 🔴 ISSUES FOUND  
 **Errors:** 1 · **Warnings:** 26
 
@@ -43,6 +43,7 @@
 ## Electives Hub (electives-hub.html)
 
 ✅ No issues found.
+
 > Note: Electives hub loads courses dynamically from `course-registry.json` (no static `BASE_COURSES` array). Checks H-1, H-2, X-2, X-3 are skipped — the registry is the sole source of truth for the hub.
 
 ## Cross-References
@@ -63,6 +64,6 @@
 
 ### Stats
 - Registry courses: 131 (126 live, 3 coming soon, 2 retired)
-- courses.html internal links checked: 21
+- courses.html internal links checked: 20
 - Electives hub BASE_COURSES: n/a (registry-driven)
 - Module files verified: 764

@@ -1,7 +1,7 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-16 14:08 UTC
-**Status:** 🔴 ISSUES FOUND
+**Generated:** 2026-12-17 14:12 UTC  
+**Status:** 🔴 ISSUES FOUND  
 **Errors:** 1 · **Warnings:** 27
 
 ---
@@ -14,7 +14,7 @@
 
 ### Warnings (24)
 
-- 🟡 **EXTRA_MODULES**: `society` has 9 module files but registry defines 8 modules
+- 🟡 **EXTRA_MODULES**: `ai-in-society` has 9 module files but registry defines 8 modules
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 module files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 module files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 module files but registry defines 8 modules
@@ -39,9 +39,11 @@
 - 🟡 **EXTRA_MODULES**: `ai-in-gaming-and-interactive-media` has 6 module files but registry defines 3 modules
 - 🟡 **EXTRA_MODULES**: `is-the-robot-being-fair` has 4 module files but registry defines 1 modules
 
+
 ## courses.html
 
 ✅ No issues found.
+
 
 ## Electives Hub (electives-hub.html)
 
@@ -49,13 +51,15 @@
 
 ✅ No issues found.
 
+
 ## Cross-References
 
 ### Warnings (3)
 
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` (dir `ar-8`) has no `?course=` link from courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` (dir `ap-7`) has no `?course=` link from courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` (dir `eval-benchmark`) has no `?course=` link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no `?course=` link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no `?course=` link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no `?course=` link from courses.html
+
 
 ---
 
@@ -68,7 +72,7 @@
 ### Stats
 
 - Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal links checked: 21
+- courses.html internal links checked: 161
 - courses.html unique `?course=` IDs: 123
 - Electives hub BASE_COURSES: n/a (registry-only)
 - Module files verified: 780

@@ -1,11 +1,11 @@
 # AESOP Anthropic Usage Report
 
-**Report date:** 2026-12-19 (covering yesterday: 2026-12-18)
-**Month-to-date cost:** $3.37 (2026-12)
+**Report date:** 2026-12-20 (covering yesterday: 2026-12-19)
+**Month-to-date cost:** $3.67 (2026-12)
 
 ---
 
-## Yesterday — 2026-12-18
+## Yesterday — 2026-12-19
 
 ### Cost by routine (estimated from cadence)
 
@@ -40,6 +40,7 @@ secrets support to Routines._
 | 2026-12-15 | $0.30 | $2.77 |
 | 2026-12-17 | $0.30 | $3.07 |
 | 2026-12-18 | $0.30 | $3.37 |
+| 2026-12-19 | $0.30 | $3.67 |
 
 ---
 

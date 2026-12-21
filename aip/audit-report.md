@@ -1,8 +1,8 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-20 14:13 UTC  
+**Generated:** 2026-12-21 14:11 UTC  
 **Status:** 🔴 ISSUES FOUND  
-**Errors:** 3 · **Warnings:** 26
+**Errors:** 3 · **Warnings:** 28
 
 ---
 
@@ -52,11 +52,13 @@ _Hub loads courses dynamically from `course-registry.json` (no static `BASE_COUR
 
 ## Cross-References
 
-### Warnings (3)
+### Warnings (5)
 
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-11` has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `society` has no link from courses.html
 
 ---
 
@@ -69,7 +71,7 @@ _Hub loads courses dynamically from `course-registry.json` (no static `BASE_COUR
 
 ### Stats
 - Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal paths checked: 21
+- courses.html internal paths checked: 20
 - courses.html course IDs referenced: 123
-- Electives hub courses (dynamic from registry): 126
+- Electives hub courses (dynamic from registry): 128
 - Module files verified: 764

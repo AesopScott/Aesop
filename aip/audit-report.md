@@ -1,21 +1,17 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-20 14:13 UTC  
-**Status:** 🔴 ISSUES FOUND  
-**Errors:** 3 · **Warnings:** 26
+**Generated:** 2026-12-22 14:14 UTC
+**Status:** 🔴 ISSUES FOUND
+**Errors:** 1 · **Warnings:** 26
 
 ---
 
 ## Course Registry (course-registry.json)
 
-### Errors (3)
-
-- 🔴 **MISSING_DIR**: Registry course `society` references `/ai-academy/modules/society/` which does not exist
-- 🔴 **MISSING_DIR**: Registry course `ar-11` references `/ai-academy/modules/ar-11/` which does not exist
+### Errors (1)
 - 🔴 **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
 ### Warnings (23)
-
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 module files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 module files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 module files but registry defines 8 modules
@@ -46,30 +42,27 @@
 
 ## Electives Hub (electives-hub.html)
 
-_Hub loads courses dynamically from `course-registry.json` (no static `BASE_COURSES` array). Hub courses = registry entries with `status: "live"`._
+> Electives hub is **registry-only** (v1.1.0+): it fetches `course-registry.json` at runtime and has no hardcoded `BASE_COURSES` array. H-1 and H-2 checks are not applicable; registry integrity is the single source of truth.
 
 ✅ No issues found.
 
 ## Cross-References
 
 ### Warnings (3)
-
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no link from courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no link from courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course "ar-8" (key `ar-8`) has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course "ap-7" (key `ap-7`) has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course "eval-benchmark" (key `eval-benchmark`) has no link from courses.html
 
 ---
 
 ## Summary
 
-**3 error(s) require attention:**
-1. **MISSING_DIR**: Registry course `society` references `/ai-academy/modules/society/` which does not exist
-2. **MISSING_DIR**: Registry course `ar-11` references `/ai-academy/modules/ar-11/` which does not exist
-3. **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
+**1 error(s) require attention:**
+1. **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
 ### Stats
-- Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal paths checked: 21
-- courses.html course IDs referenced: 123
-- Electives hub courses (dynamic from registry): 126
+- Registry courses: 131 (126 live, 3 coming soon, 2 retired)
+- courses.html internal links checked: 163
+- courses.html `?course=` IDs collected: 123
+- Electives hub BASE_COURSES: N/A (registry-only hub)
 - Module files verified: 764

@@ -1,6 +1,6 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-25 14:12 UTC
+**Generated:** 2026-12-26 14:12 UTC
 **Status:** 🔴 ISSUES FOUND
 **Errors:** 1 · **Warnings:** 29
 
@@ -49,7 +49,6 @@
 
 ## Cross-References
 
-
 ### Warnings (5)
 
 - 🟡 **NOT_IN_COURSES_HTML**: registry course "`society`" has no link from courses.html
@@ -65,7 +64,6 @@
 **1 error(s) require attention:**
 
 1. MISSING_DIR: eval-benchmark → `/ai-academy/modules/eval-benchmark/` does not exist
-
 
 ### Stats
 - Registry courses: 131 (128 live, 3 coming soon)

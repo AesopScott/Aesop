@@ -1,6 +1,6 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-26 14:12 UTC
+**Generated:** 2026-12-27 14:13 UTC
 **Status:** 🔴 ISSUES FOUND
 **Errors:** 1 · **Warnings:** 29
 
@@ -70,4 +70,4 @@
 - courses.html internal links checked: 21
 - courses.html course IDs via `?course=`: 123
 - Electives hub BASE_COURSES: 0 _(registry-driven; no hardcoded array)_
-- Module files verified: 780
+- Module files verified: 875

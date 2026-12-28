@@ -1,11 +1,11 @@
 # AESOP Anthropic Usage Report
 
-**Report date:** 2026-12-27 (covering yesterday: 2026-12-26)
-**Month-to-date cost:** $4.93 (2026-12)
+**Report date:** 2026-12-28 (covering yesterday: 2026-12-27)
+**Month-to-date cost:** $5.28 (2026-12)
 
 ---
 
-## Yesterday — 2026-12-26
+## Yesterday — 2026-12-27
 
 ### Cost by routine (estimated from cadence)
 
@@ -15,11 +15,11 @@
 | Daily AI News | 1 | Sonnet | $0.04 |
 | Registry Audit | 1 | Sonnet | $0.03 |
 | Rubric Review | 1 | Sonnet | $0.08 |
-| Broken Link Crawler | 0 | Sonnet | $0.00 |
+| Broken Link Crawler | 1 | Sonnet | $0.04 |
 | Weekly Changelog | 0 | Haiku | $0.00 |
 | Git Sync | 1 | Sonnet | $0.01 |
 | Daily Usage Report | 1 | Haiku | $0.00 |
-| **Total** | | | **$0.30** |
+| **Total** | | | **$0.35** |
 
 _Costs are estimates based on routine cadence and typical token budgets.
 Actual billing may differ. Live usage data requires Anthropic to add
@@ -45,6 +45,7 @@ secrets support to Routines._
 | 2026-12-23 | $0.30 | $4.33 |
 | 2026-12-24 | $0.30 | $4.63 |
 | 2026-12-26 | $0.30 | $4.93 |
+| 2026-12-27 | $0.35 | $5.28 |
 
 ---
 

@@ -1,8 +1,8 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-28 14:14 UTC
+**Generated:** 2026-12-29 14:11 UTC
 **Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 26
+**Errors:** 1 · **Warnings:** 29
 
 ---
 
@@ -12,8 +12,9 @@
 
 - 🔴 **MISSING_DIR**: `eval-benchmark` → `ai-academy/modules/eval-benchmark/` does not exist
 
-### Warnings (23)
+### Warnings (24)
 
+- 🟡 **EXTRA_MODULES**: `society` has 9 `-m*.html` files on disk but registry defines 8 modules
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 `-m*.html` files on disk but registry defines 8 modules
@@ -50,8 +51,10 @@
 
 ## Cross-References
 
-### Warnings (3)
+### Warnings (5)
 
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `society` has no `?course=society` link in courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-11` has no `?course=ar-11` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no `?course=ar-8` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no `?course=ap-7` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no `?course=eval-benchmark` link in courses.html
@@ -61,12 +64,10 @@
 ## Summary
 
 **1 error(s) require attention:**
-
 1. **MISSING_DIR**: `eval-benchmark` → `ai-academy/modules/eval-benchmark/` does not exist
 
 ### Stats
-- Registry courses: 131 (126 live, 3 coming soon, 2 retired)
-- courses.html internal links checked: 163
-- courses.html course IDs referenced via `?course=`: 123
-- Electives hub BASE_COURSES: 126
-- Module files verified: 764
+- Registry courses: 131 (128 live, 3 coming soon)
+- courses.html internal links checked: 20
+- Electives hub BASE_COURSES: dynamic (loaded from registry at runtime)
+- Module files verified: 780

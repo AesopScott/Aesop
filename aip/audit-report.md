@@ -1,20 +1,21 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-29 14:11 UTC
+**Generated:** 2026-12-30 14:11 UTC
 **Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 29
+**Errors:** 3 · **Warnings:** 28
 
 ---
 
 ## Course Registry (course-registry.json)
 
-### Errors (1)
+### Errors (3)
 
+- 🔴 **MISSING_DIR**: `society` → `ai-academy/modules/society/` does not exist
+- 🔴 **MISSING_DIR**: `ar-11` → `ai-academy/modules/ar-11/` does not exist
 - 🔴 **MISSING_DIR**: `eval-benchmark` → `ai-academy/modules/eval-benchmark/` does not exist
 
-### Warnings (24)
+### Warnings (23)
 
-- 🟡 **EXTRA_MODULES**: `society` has 9 `-m*.html` files on disk but registry defines 8 modules
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 `-m*.html` files on disk but registry defines 8 modules
@@ -63,11 +64,13 @@
 
 ## Summary
 
-**1 error(s) require attention:**
-1. **MISSING_DIR**: `eval-benchmark` → `ai-academy/modules/eval-benchmark/` does not exist
+**3 error(s) require attention:**
+1. **MISSING_DIR**: `society` → `ai-academy/modules/society/` does not exist
+2. **MISSING_DIR**: `ar-11` → `ai-academy/modules/ar-11/` does not exist
+3. **MISSING_DIR**: `eval-benchmark` → `ai-academy/modules/eval-benchmark/` does not exist
 
 ### Stats
 - Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal links checked: 20
+- courses.html internal links checked: 21
 - Electives hub BASE_COURSES: dynamic (loaded from registry at runtime)
-- Module files verified: 780
+- Module files verified: 764

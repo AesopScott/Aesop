@@ -1,8 +1,8 @@
 # AESOP Course Audit Report
 
-**Generated:** 2026-12-29 14:11 UTC
+**Generated:** 2026-12-31 14:12 UTC
 **Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 29
+**Errors:** 1 · **Warnings:** 27
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### Warnings (24)
 
-- 🟡 **EXTRA_MODULES**: `society` has 9 `-m*.html` files on disk but registry defines 8 modules
+- 🟡 **EXTRA_MODULES**: `ai-in-society` has 9 `-m*.html` files on disk but registry defines 8 modules
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 `-m*.html` files on disk but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 `-m*.html` files on disk but registry defines 8 modules
@@ -45,16 +45,14 @@
 
 ## Electives Hub (electives-hub.html)
 
-ℹ️ `electives-hub.html` loads courses dynamically from `course-registry.json` (via `loadCourseRegistry()`), filtering `status === 'live'`. There is no static `BASE_COURSES` array to audit, so **H-1**, **H-2**, **X-2**, and **X-3** are satisfied by construction for live courses — if the registry is clean (checks R-\*), the hub is clean.
+ℹ️ `electives-hub.html` loads courses dynamically from `course-registry.json` (via `loadCourseRegistry()`), filtering `status === 'live'`. There is no static `BASE_COURSES` array to audit, so **H-1**, **H-2**, **X-2**, and **X-3** are satisfied by construction for live courses — if the registry is clean (checks R-*), the hub is clean.
 
 ✅ No issues found.
 
 ## Cross-References
 
-### Warnings (5)
+### Warnings (3)
 
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `society` has no `?course=society` link in courses.html
-- 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-11` has no `?course=ar-11` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ar-8` has no `?course=ar-8` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `ap-7` has no `?course=ap-7` link in courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course `eval-benchmark` has no `?course=eval-benchmark` link in courses.html
@@ -68,6 +66,6 @@
 
 ### Stats
 - Registry courses: 131 (128 live, 3 coming soon)
-- courses.html internal links checked: 20
+- courses.html internal links checked: 163
 - Electives hub BASE_COURSES: dynamic (loaded from registry at runtime)
 - Module files verified: 780

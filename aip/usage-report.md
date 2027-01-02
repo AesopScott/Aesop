@@ -1,11 +1,11 @@
 # AESOP Anthropic Usage Report
 
-**Report date:** 2026-12-31 (covering yesterday: 2026-12-30)
-**Month-to-date cost:** $5.58 (2026-12)
+**Report date:** 2027-01-02 (covering yesterday: 2027-01-01)
+**Month-to-date cost:** $0.30 (2027-01)
 
 ---
 
-## Yesterday — 2026-12-30
+## Yesterday — 2027-01-01
 
 ### Cost by routine (estimated from cadence)
 
@@ -25,28 +25,11 @@ _Costs are estimates based on routine cadence and typical token budgets.
 Actual billing may differ. Live usage data requires Anthropic to add
 secrets support to Routines._
 
-### Running totals — December 2026
+### Running totals — January 2027
 
 | Date | Daily cost | Cumulative |
 |------|-----------|-----------|
-| 2026-12-02 | $0.30 | $0.30 |
-| 2026-12-03 | $0.30 | $0.60 |
-| 2026-12-04 | $0.30 | $0.90 |
-| 2026-12-05 | $0.30 | $1.20 |
-| 2026-12-07 | $0.31 | $1.51 |
-| 2026-12-09 | $0.30 | $1.81 |
-| 2026-12-13 | $0.35 | $2.16 |
-| 2026-12-14 | $0.31 | $2.47 |
-| 2026-12-15 | $0.30 | $2.77 |
-| 2026-12-17 | $0.30 | $3.07 |
-| 2026-12-18 | $0.30 | $3.37 |
-| 2026-12-20 | $0.35 | $3.72 |
-| 2026-12-21 | $0.31 | $4.03 |
-| 2026-12-23 | $0.30 | $4.33 |
-| 2026-12-24 | $0.30 | $4.63 |
-| 2026-12-26 | $0.30 | $4.93 |
-| 2026-12-27 | $0.35 | $5.28 |
-| 2026-12-30 | $0.30 | $5.58 |
+| 2027-01-01 | $0.30 | $0.30 |
 
 ---
 

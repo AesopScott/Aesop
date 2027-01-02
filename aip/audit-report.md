@@ -1,17 +1,18 @@
 # AESOP Course Audit Report
 
-**Generated:** 2027-01-01 14:13 UTC
+**Generated:** 2027-01-02 14:12 UTC
 **Status:** 🔴 ISSUES FOUND
-**Errors:** 1 · **Warnings:** 26
+**Errors:** 1 · **Warnings:** 27
 
 ---
 
 ## Course Registry (course-registry.json)
 
 ### Errors (1)
-- 🔴 **MISSING_DIR**: Registry course `eval-benchmark` (key `eval-benchmark`) references `/ai-academy/modules/eval-benchmark/` which does not exist
+- 🔴 **MISSING_DIR**: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
-### Warnings (23)
+### Warnings (24)
+- 🟡 **EXTRA_MODULES**: `society` has 9 files but registry defines 8 modules
 - 🟡 **EXTRA_MODULES**: `ai-and-education` has 7 files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `ai-leadership` has 7 files but registry defines 6 modules
 - 🟡 **EXTRA_MODULES**: `gpt-vs-claude-vs-gemini` has 9 files but registry defines 8 modules
@@ -51,8 +52,8 @@ _Registry-only hub detected (v1.1.0+); all course data sourced from `course-regi
 _Hub↔registry cross-checks (X-2, X-3) skipped — hub is registry-only._
 
 ### Warnings (3)
-- 🟡 **NOT_IN_COURSES_HTML**: registry course "ap-7" has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course "ar-8" has no link from courses.html
+- 🟡 **NOT_IN_COURSES_HTML**: registry course "ap-7" has no link from courses.html
 - 🟡 **NOT_IN_COURSES_HTML**: registry course "eval-benchmark" has no link from courses.html
 
 ---
@@ -60,10 +61,10 @@ _Hub↔registry cross-checks (X-2, X-3) skipped — hub is registry-only._
 ## Summary
 
 **1 error(s) require attention:**
-1. MISSING_DIR: Registry course `eval-benchmark` (key `eval-benchmark`) references `/ai-academy/modules/eval-benchmark/` which does not exist
+1. MISSING_DIR: Registry course `eval-benchmark` references `/ai-academy/modules/eval-benchmark/` which does not exist
 
 ### Stats
-- Registry courses: 126 (126 live, 0 coming soon, 0 retired)
-- courses.html internal links checked: 163
+- Registry courses: 131 (126 live, 3 coming soon, 2 retired)
+- courses.html internal links checked: 20
 - Electives hub BASE_COURSES: registry-only (no static entries)
-- Module files verified: 764
+- Module files verified: 807
